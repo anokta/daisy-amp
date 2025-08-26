@@ -1,0 +1,46 @@
+---
+Checks: >
+  -*,
+
+  bugprone-*,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-implicit-widening-of-multiplication-result,
+
+  clang-analyzer-*,
+  concurrency-*,
+  google-*,
+  misc-*,
+
+  modernize-*,
+  -modernize-avoid-c-arrays,
+  -modernize-use-auto,
+  -modernize-use-designated-initializers,
+  -modernize-use-integer-sign-comparison,
+  -modernize-use-ranges,
+  -modernize-use-trailing-return-type,
+
+  performance-*,
+  portability-*,
+
+  readability-*,
+  -readability-avoid-nested-conditional-operator,
+  -readability-function-cognitive-complexity,
+  -readability-implicit-bool-conversion,
+  -readability-magic-numbers,
+  -readability-math-missing-parentheses,
+  -readability-uppercase-literal-suffix,
+
+CheckOptions:
+  - key: bugprone-easily-swappable-parameters.ModelImplicitConversions
+    value: '0'
+  - key: misc-non-private-member-variables-in-classes.IgnoreClassesWithAllMemberVariablesBeingPublic
+    value: '1'
+  - key: readability-braces-around-statements.ShortStatementLines
+    value: '1'
+  - key: readability-identifier-length.IgnoredParameterNames
+    value: '[abint]|i[dt]'
+  - key: readability-identifier-length.IgnoredVariableNames
+    value: '_|[abint]|i[dt]'
+
+FormatStyle: 'file'
+...

@@ -1,0 +1,28 @@
+{
+  "black-formatter.args": [
+    "--line-length=100"
+  ],
+  "C_Cpp.clang_format_style": "file",
+  "C_Cpp.codeAnalysis.clangTidy.config": "",
+  "C_Cpp.codeAnalysis.clangTidy.enabled": true,
+  "C_Cpp.codeAnalysis.exclude": {
+    "build/**": true,
+  },
+  "C_Cpp.default.cppStandard": "c++20",
+  "C_Cpp.default.includePath": [
+    "${workspaceRoot}",
+    "${default}",
+  ],
+  "clang-format.language.c.enable": false,
+  "clang-format.language.cpp.enable": false,
+  "clang-format.style": "file",
+  "cmake.configureOnEdit": false,
+  "cmake.configureOnOpen": false,
+  "cmake.automaticReconfigure": false,
+  "cmake.enableAutomaticKitScan": false,
+  "csharp.format.enable": false,
+  "editor.insertSpaces": true,
+  "editor.tabSize": 2,
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+}
