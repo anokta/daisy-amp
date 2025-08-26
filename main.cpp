@@ -1,3 +1,4 @@
+#include <algorithm>
 #include <cmath>
 
 #include "daisy_pod.h"
@@ -16,7 +17,7 @@ static void AudioCallback(daisy::AudioHandle::InputBuffer in, daisy::AudioHandle
   const float gain = std::pow(10.0f, 0.05f * hw.knob1.Value() * kMaxGainDb);
   for (int i = 0; i < kChannelCount; ++i) {
     for (int frame = 0; frame < kFrameCount; ++frame) {
-      out[i][frame] = gain * in[i][frame];
+      out[i][frame] = std::clamp(gain * in[i][frame], -1.0f, 1.0f);
     }
   }
 }
